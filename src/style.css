@@ -1,0 +1,21 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #120d0a; color: #efe6d4;
+  font-family: Georgia, "Iowan Old Style", serif; }
+canvas { display: block; cursor: crosshair; touch-action: none; }
+.hud { position: fixed; left: 14px; top: 12px; display: grid; grid-template-columns: auto auto; gap: 8px 12px;
+  align-items: center; background: rgba(18,12,8,.72); border: 1px solid rgba(210,180,120,.35); border-radius: 14px;
+  padding: 10px 12px; backdrop-filter: blur(4px); max-width: 300px; }
+.title { grid-column: 1 / -1; font-size: 17px; font-weight: 700; color: #e9cf8e; }
+.dial { display: flex; align-items: center; gap: 10px; grid-column: 1 / -1; }
+.dial canvas { width: 60px; height: 60px; cursor: default; }
+.season { font-size: 18px; }
+.controls, .seasons { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; }
+.hud button { font: inherit; font-size: 14px; color: #efe6d4; background: rgba(255,255,255,.08);
+  border: 1px solid rgba(210,180,120,.4); border-radius: 8px; padding: 4px 9px; cursor: pointer; }
+.hud button:hover { background: rgba(255,255,255,.18); }
+.hud button.on { background: #e9cf8e; color: #2a1a0a; }
+.count { grid-column: 1 / -1; font-size: 13px; opacity: .75; font-style: italic; }
+.tip { position: fixed; display: none; pointer-events: none; background: rgba(18,12,8,.85); border: 1px solid #c9a24a;
+  border-radius: 6px; padding: 3px 8px; font-size: 13px; white-space: nowrap; }
+.help { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: rgba(18,12,8,.75);
+  border-radius: 999px; padding: 8px 18px; font-size: 15px; transition: opacity 1s; pointer-events: none; }
+.help.gone { opacity: 0; }

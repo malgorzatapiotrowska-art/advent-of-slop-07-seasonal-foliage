@@ -1,32 +1,33 @@
-# My Advent of AI Slop entry
+# Seasonal foliage: mushrooms in the abandoned toy factory
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 7 of [Advent of AI Slop](https://advent-of-slop.quesma.com). The toy factory from
+[day 6](https://github.com/malgorzatapiotrowska-art/advent-of-slop-06-goldbergs-toy-factory), years later. The
+windows are broken, the shop sags, the gears have rusted, and the teddy bears have slumped on the stopped conveyor.
+Ivy climbs the walls and turns from spring green to autumn red; leaves, petals and snow blow in through the hole in
+the roof.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+And the mushrooms have moved in. A mycelium network spreads under the floorboards and fruits with the seasons:
+morels in spring, chanterelles in summer, fly agarics, shaggy inkcaps and puffballs in autumn, and ghostly
+glowcaps that shine through the winter. Turkey-tail brackets and oyster mushrooms grow on the walls and the old
+machines.
 
-## Publishing
+Click the floor or the walls to scatter spores, click a puffball to burst it, make it rain to speed things up, and
+jump between seasons or speed up time from the panel. Add `?season=autumn` (or spring, summer, winter) to the
+address to start in a season.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## Sources
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+None. Everything is drawn in code on a canvas (`src/main.ts`).
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## How it was made
 
-## More
-
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+Built by Claude (Opus 5.5, model `claude-opus-5-5`) as an agent in a Claude chat session, from a one-line brief:
+mushrooms growing from an abandoned toy factory. Vite and TypeScript, from the
+[Advent of AI Slop template](https://github.com/QuesmaOrg/advent-of-slop-template). Token usage was not measured
+precisely: on the order of 100k tokens.
 
 ```sh
 pnpm install
-pnpm dev      # http://localhost:5173/
+pnpm dev
 pnpm build
 ```
